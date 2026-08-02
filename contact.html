@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Book a Free Consultation | Elevate Wealth Services</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Get in touch with Elevate Wealth Services for personalized financial advice, mutual funds, insurance, and loan assistance in Chandigarh, India.">
+  <meta name="keywords" content="contact financial advisor, Elevate Wealth Services contact, financial planner Chandigarh, book consultation">
+  <meta name="author" content="Elevate Wealth Services">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Us — Book a Free Consultation | Elevate Wealth Services">
+  <meta property="og:description" content="Get in touch with Elevate Wealth Services for personalized financial advice, mutual funds, insurance, and loan assistance in Chandigarh, India.">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Contact Us — Book a Free Consultation | Elevate Wealth Services">
+  <meta property="twitter:description" content="Get in touch with Elevate Wealth Services for personalized financial advice, mutual funds, insurance, and loan assistance in Chandigarh, India.">
+  
+  <!-- JSON-LD LocalBusiness Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Elevate Wealth Services",
+    "image": "https://www.elevatewealthservices.com/img/logo.png",
+    "@id": "https://www.elevatewealthservices.com",
+    "url": "https://www.elevatewealthservices.com",
+    "telephone": "+919815519057",
+    "email": "info@elevatewealthservices.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Chandigarh",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    ],
+    "sameAs": [
+      "https://wa.me/919815519057"
+    ]
+  }
+  </script>
+
+  <!-- Fonts + CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <style>
+    .contact-info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .contact-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1.5rem;
+    }
+    .contact-icon {
+      background: var(--bg-blue-light, #EFF6FF);
+      color: var(--color-secondary, #2563EB);
+      padding: 1rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .contact-details h3 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 1.125rem;
+      margin-bottom: 0.25rem;
+      color: var(--color-primary, #0F172A);
+    }
+    .contact-details p {
+      color: #64748B;
+      font-size: 0.875rem;
+      margin: 0;
+    }
+    .contact-details a {
+      color: var(--color-primary, #0F172A);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    .contact-details a:hover {
+      color: var(--color-secondary, #2563EB);
+    }
+    
+    .map-container {
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+      height: 450px;
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    
+    .working-hours ul {
+      list-style: none;
+      padding: 0;
+      margin: 1.5rem 0 0 0;
+    }
+    .working-hours li {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid #E2E8F0;
+      color: #334155;
+    }
+    .working-hours li:last-child {
+      border-bottom: none;
+    }
+    .working-hours li strong {
+      color: var(--color-primary, #0F172A);
+    }
+    .working-hours-note {
+      margin-top: 1rem;
+      font-size: 0.875rem;
+      color: var(--color-success, #10B981);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    
+    /* Form Utilities */
+    .w-full { width: 100%; }
+    .mt-4 { margin-top: 1rem; }
+    .mt-6 { margin-top: 1.5rem; }
+    
+    .success-message {
+      background: #D1FAE5;
+      color: #065F46;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      margin-bottom: 1.5rem;
+      display: none;
+      border: 1px solid #34D399;
+    }
+    .success-message.show {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loader">
+      <span class="logo-icon loader-icon">E</span>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+  
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">E</span>
+        <span class="logo-text">Elevate<span class="logo-highlight">Wealth</span></span>
+      </a>
+      <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle">Services <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+          <ul class="dropdown-menu">
+            <li><a href="mutual-funds.html">Mutual Funds</a></li>
+            <li><a href="loans.html">Loan Assistance</a></li>
+            <li><a href="insurance.html">Insurance Solutions</a></li>
+            <li><a href="stocks.html">Stock Investment</a></li>
+          </ul>
+        </li>
+        <li><a href="sip-calculator.html">SIP Calculator</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Book Free Consultation</a></li>
+      </ul>
+    </div>
+  </nav>
+  
+  <!-- Page Hero -->
+  <header class="hero-section section-gradient">
+    <div class="container hero-content text-center" style="max-width: 800px; margin: 0 auto;">
+      <div class="breadcrumb justify-center" data-animate="fade-in">
+        <a href="index.html">Home</a> 
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg> 
+        <span>Contact</span>
+      </div>
+      <h1 class="heading-xl text-gradient" data-animate="slide-up">Get In Touch</h1>
+      <p class="text-lg mt-4" data-animate="slide-up" style="animation-delay: 0.1s;">We’re here to help you make confident financial decisions. Reach out today and let's start planning your future.</p>
+    </div>
+  </header>
+
+  <!-- Contact Grid Section -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        
+        <!-- Left: Contact Form -->
+        <div data-animate="slide-right">
+          <div class="premium-card">
+            <h2 class="heading-md mb-6">Send Us a Message</h2>
+            
+            <div id="formSuccess" class="success-message">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 0.5rem; display: inline-block;"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+              Thank you! We have received your message and will get back to you within 24 hours.
+            </div>
+            
+            <form id="contactForm" onsubmit="event.preventDefault(); document.getElementById('formSuccess').classList.add('show'); this.reset();">
+              <div class="form-group mb-4">
+                <label for="contactName" class="form-label">Full Name <span class="text-error">*</span></label>
+                <input type="text" id="contactName" class="form-input" required placeholder="John Doe">
+                <span class="form-error">Please enter your full name</span>
+              </div>
+              
+              <div class="form-group mb-4">
+                <label for="contactEmail" class="form-label">Email Address <span class="text-error">*</span></label>
+                <input type="email" id="contactEmail" class="form-input" required placeholder="john@example.com">
+                <span class="form-error">Please enter a valid email address</span>
+              </div>
+              
+              <div class="form-group mb-4">
+                <label for="contactPhone" class="form-label">Phone Number <span class="text-error">*</span></label>
+                <input type="tel" id="contactPhone" class="form-input" required placeholder="10-digit mobile number" pattern="[0-9]{10}">
+                <span class="form-error">Please enter a valid 10-digit mobile number</span>
+              </div>
+              
+              <div class="form-group mb-4">
+                <label for="contactService" class="form-label">Service Interest</label>
+                <select id="contactService" class="form-select">
+                  <option value="" disabled selected>Select a service...</option>
+                  <option value="mutual-funds">Mutual Fund Investment</option>
+                  <option value="loans">Loan Assistance</option>
+                  <option value="insurance">Insurance Solutions</option>
+                  <option value="stocks">Stock Market Investment</option>
+                  <option value="financial-planning">Financial Planning</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="form-error">Please select a service</span>
+              </div>
+              
+              <div class="form-group mb-6">
+                <label for="contactMessage" class="form-label">Your Message <span class="text-error">*</span></label>
+                <textarea id="contactMessage" class="form-textarea" rows="4" required placeholder="How can we help you achieve your financial goals?"></textarea>
+                <span class="form-error">Please enter your message</span>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-lg w-full">Send Message</button>
+            </form>
+          </div>
+        </div>
+        
+        <!-- Right: Contact Information -->
+        <div data-animate="slide-left">
+          <div class="contact-info-grid stagger-children">
+            
+            <div class="glass-card contact-card">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div class="contact-details">
+                <h3>Call Us</h3>
+                <a href="tel:+919815519057">+91 98155 19057</a>
+                <p>Call us for immediate assistance</p>
+              </div>
+            </div>
+            
+            <div class="glass-card contact-card">
+              <div class="contact-icon" style="color: #25D366; background: #E8F9F0;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </div>
+              <div class="contact-details">
+                <h3>WhatsApp Us</h3>
+                <a href="https://wa.me/919815519057" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+                <p>Quick responses via WhatsApp</p>
+              </div>
+            </div>
+            
+            <div class="glass-card contact-card">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+              </div>
+              <div class="contact-details">
+                <h3>Email Us</h3>
+                <a href="mailto:info@elevatewealthservices.com">info@elevatewealthservices.com</a>
+                <p>We respond within 24 hours</p>
+              </div>
+            </div>
+            
+            <div class="glass-card contact-card">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-details">
+                <h3>Visit Us</h3>
+                <p style="color: var(--color-primary)">Chandigarh, India</p>
+                <p>In-person consultations available</p>
+              </div>
+            </div>
+            
+          </div>
+          
+          <div class="premium-card working-hours mt-6" data-animate="scale-in">
+            <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <h3 class="heading-sm mb-0">Working Hours</h3>
+            </div>
+            <ul>
+              <li><span>Monday - Friday</span> <strong>10:00 AM - 6:00 PM</strong></li>
+              <li><span>Saturday</span> <strong>10:00 AM - 2:00 PM</strong></li>
+              <li><span>Sunday</span> <strong>Closed</strong></li>
+            </ul>
+            <div class="working-hours-note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+              Online consultations available across India
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Maps Section -->
+  <section class="section section-dark pt-0">
+    <div class="container">
+      <div class="map-container" data-animate="fade-in">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d109744.22437379677!2d76.68831222676498!3d30.733314599428777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fed0be66ec96b%3A0xa5ff67f9527319fe!2sChandigarh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Elevate Wealth Services Location in Chandigarh"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section section-gradient">
+    <div class="container text-center" style="max-width: 800px; margin: 0 auto;">
+      <h2 class="heading-lg text-white mb-4" data-animate="slide-up">Ready to Take the Next Step?</h2>
+      <p class="text-white text-opacity-90 text-lg mb-8" data-animate="slide-up" style="animation-delay: 0.1s;">Book a free, no-obligation consultation with our financial experts to discuss your goals and discover how we can help you achieve them.</p>
+      <div data-animate="scale-in" style="animation-delay: 0.2s;">
+        <a href="tel:+919815519057" class="btn btn-gold btn-lg btn-magnetic">Call Now: +91 98155 19057</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium Footer -->
+  <footer class="premium-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="logo-icon">E</span>
+            <span class="logo-text">Elevate<span class="logo-highlight">Wealth</span></span>
+          </a>
+          <p class="footer-description">Your trusted partner for comprehensive financial solutions. We help you build, protect, and grow your wealth through expert guidance and personalised strategies.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/919815519057" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+            <a href="tel:+919815519057" aria-label="Phone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></a>
+            <a href="mailto:info@elevatewealthservices.com" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="sip-calculator.html">SIP Calculator</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="mutual-funds.html">Mutual Funds</a></li>
+            <li><a href="loans.html">Loan Assistance</a></li>
+            <li><a href="insurance.html">Insurance Solutions</a></li>
+            <li><a href="stocks.html">Stock Investment</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg> +91 98155 19057</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg> info@elevatewealthservices.com</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Chandigarh, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-compliance">
+        <p><strong>AMFI Registered</strong> Mutual Fund Distributor</p>
+        <p>Mutual Fund investments are subject to market risks. Read all scheme-related documents carefully before investing.</p>
+        <p>Insurance is a subject matter of solicitation. IRDAI is not involved in activities like selling insurance directly or indirectly.</p>
+        <p>Trading services are facilitated through our official trading partner, Aditya Birla Elevate. Elevate Wealth Services operates as an Authorized Sub Broker.</p>
+        <p>Loan assistance is subject to lender eligibility criteria and approval processes.</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Elevate Wealth Services. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/919815519057" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+  
+  <!-- Cookie Banner -->
+  <div class="cookie-banner" id="cookieBanner">
+    <p>We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary btn-sm" id="acceptCookies">Accept</button>
+      <button class="btn btn-outline btn-sm" id="declineCookies">Decline</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/form-validation.js"></script>
+</body>
+</html>

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insurance Solutions — Health, Life, Term & Motor Insurance | Elevate Wealth Services</title>
+  <meta name="description" content="Protect what matters most with comprehensive insurance solutions from Elevate Wealth Services. We offer Health, Life, Term, Motor, and Business insurance with IRDAI certified guidance.">
+  <meta name="keywords" content="Insurance Solutions, Health Insurance, Life Insurance, Term Insurance, Motor Insurance, Travel Insurance, Business Insurance, Elevate Wealth Services, IRDAI certified">
+  <meta property="og:title" content="Insurance Solutions — Health, Life, Term & Motor Insurance | Elevate Wealth Services">
+  <meta property="og:description" content="Protect what matters most with comprehensive insurance solutions from Elevate Wealth Services. We offer Health, Life, Term, Motor, and Business insurance.">
+  <meta property="og:type" content="website">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Insurance Solutions — Elevate Wealth Services",
+    "description": "Comprehensive insurance solutions including Health, Life, Term, Motor, Travel, Personal Accident, and Business Insurance provided by IRDAI certified professionals.",
+    "provider": {
+      "@type": "FinancialService",
+      "name": "Elevate Wealth Services"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loader">
+      <span class="logo-icon loader-icon">E</span>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+  
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">E</span>
+        <span class="logo-text">Elevate<span class="logo-highlight">Wealth</span></span>
+      </a>
+      <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle active">Services <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+          <ul class="dropdown-menu">
+            <li><a href="mutual-funds.html">Mutual Funds</a></li>
+            <li><a href="loans.html">Loan Assistance</a></li>
+            <li><a href="insurance.html" class="active">Insurance Solutions</a></li>
+            <li><a href="stocks.html">Stock Investment</a></li>
+          </ul>
+        </li>
+        <li><a href="sip-calculator.html">SIP Calculator</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Book Free Consultation</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <header class="hero-section section-dark">
+    <div class="container hero-content text-center" data-animate="slide-up">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <a href="#">Services</a> <span>/</span> <span class="current">Insurance Solutions</span>
+      </div>
+      <h1 class="heading-xl">Insurance <span class="text-gradient">Solutions</span></h1>
+      <p class="text-lg">Protecting what matters most with comprehensive, tailored insurance plans designed to secure your family's future and provide absolute peace of mind.</p>
+    </div>
+  </header>
+
+  <!-- Why Insurance Matters -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2 align-center">
+        <div data-animate="slide-right">
+          <h2 class="heading-lg">Why Insurance <span class="text-gold">Matters</span></h2>
+          <p class="text-md">Insurance is the cornerstone of a sound financial plan. It provides a safety net that protects you, your family, and your assets against unexpected life events, ensuring that your financial goals remain on track even during difficult times.</p>
+          <ul class="feature-list mt-4">
+            <li><strong>Risk Management:</strong> Safeguard your family against sudden financial burdens caused by medical emergencies, accidents, or untimely loss of life.</li>
+            <li><strong>Peace of Mind:</strong> Comprehensive coverage means you can live life to the fullest, knowing your loved ones are protected.</li>
+            <li><strong>Tax Benefits:</strong> Enjoy substantial tax savings under various sections of the Income Tax Act, such as Section 80C and Section 80D.</li>
+          </ul>
+        </div>
+        <div data-animate="slide-left" class="image-wrapper">
+          <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800" alt="Family security and insurance protection" class="rounded-xl shadow-lg w-100">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insurance Types -->
+  <section class="section section-dark bg-pattern">
+    <div class="container">
+      <div class="text-center mb-5" data-animate="fade-in">
+        <h2 class="heading-lg">Our Premium <span class="text-gradient">Insurance Offerings</span></h2>
+        <p class="text-md max-w-2xl mx-auto">Discover our extensive range of insurance products curated from top insurers to match your specific protection needs.</p>
+      </div>
+
+      <div class="grid-3" data-animate="stagger-children">
+        <!-- Health Insurance -->
+        <div class="service-card glass-card">
+          <div class="icon-wrapper mb-3 text-gold">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3 class="heading-md">Health Insurance</h3>
+          <p class="text-sm">Comprehensive medical expense coverage with cashless hospitalisation networks and robust family floater plans.</p>
+          <ul class="benefit-list text-sm mt-3">
+            <li>Cashless treatments</li>
+            <li>Critical illness cover</li>
+            <li>Pre and post hospitalisation</li>
+          </ul>
+        </div>
+
+        <!-- Life Insurance -->
+        <div class="service-card glass-card">
+          <div class="icon-wrapper mb-3 text-gold">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </div>
+          <h3 class="heading-md">Life Insurance</h3>
+          <p class="text-sm">Build lasting financial security for your family. Combine wealth creation with essential protection through endowment and ULIP options.</p>
+          <ul class="benefit-list text-sm mt-3">
+            <li>Guaranteed payouts</li>
+            <li>Wealth accumulation</li>
+            <li>Loan against policy</li>
+          </ul>
+        </div>
+
+        <!-- Term Insurance -->
+        <div class="service-card glass-card">
+          <div class="icon-wrapper mb-3 text-gold">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          </div>
+          <h3 class="heading-md">Term Insurance</h3>
+          <p class="text-sm">Pure life cover offering the highest protection at the lowest cost, essential for primary income earners to secure their family's lifestyle.</p>
+          <ul class="benefit-list text-sm mt-3">
+            <li>High sum assured</li>
+            <li>Affordable premiums</li>
+            <li>Rider attachments available</li>
+          </ul>
+        </div>
+
+        <!-- Motor Insurance -->
+        <div class="service-card glass-card">
+          <div class="icon-wrapper mb-3 text-gold">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 11h14M3 15v3a2 2 0 002 2h14a2 2 0 002-2v-3M3 15h18l-1.5-6h-15L3 15zm4 4h.01M17 19h.01"/></svg>
+          </div>
+          <h3 class="heading-md">Motor Insurance</h3>
+          <p class="text-sm">Comprehensive and third-party protection against accidents and theft, complying with mandatory legal requirements.</p>
+          <ul class="benefit-list text-sm mt-3">
+            <li>Zero depreciation cover</li>
+            <li>Roadside assistance</li>
+            <li>Personal accident cover</li>
+          </ul>
+        </div>
+
+        <!-- Travel Insurance -->
+        <div class="service-card glass-card">
+          <div class="icon-wrapper mb-3 text-gold">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <h3 class="heading-md">Travel Insurance</h3>
+          <p class="text-sm">Stay protected during domestic and international trips with coverage for medical emergencies and trip cancellations.</p>
+          <ul class="benefit-list text-sm mt-3">
+            <li>Medical evacuation</li>
+            <li>Loss of baggage</li>
+            <li>Flight delay cover</li>
+          </ul>
+        </div>
+
+        <!-- Personal Accident Insurance -->
+        <div class="service-card glass-card">
+          <div class="icon-wrapper mb-3 text-gold">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="heading-md">Personal Accident Insurance</h3>
+          <p class="text-sm">24/7 worldwide protection against accidental injuries providing essential disability cover and income replacement.</p>
+          <ul class="benefit-list text-sm mt-3">
+            <li>Permanent total disability</li>
+            <li>Temporary total disability</li>
+            <li>Education benefit for children</li>
+          </ul>
+        </div>
+
+        <!-- Business Insurance -->
+        <div class="service-card glass-card">
+          <div class="icon-wrapper mb-3 text-gold">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><path d="M9 9h6v6H9z"/></svg>
+          </div>
+          <h3 class="heading-md">Business Insurance</h3>
+          <p class="text-sm">Safeguard your enterprise with comprehensive liability coverage, asset protection, and business interruption policies.</p>
+          <ul class="benefit-list text-sm mt-3">
+            <li>Property & assets cover</li>
+            <li>Public liability</li>
+            <li>Employee benefits insurance</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How We Help -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2 align-center">
+        <div data-animate="slide-right">
+          <h2 class="heading-lg">How We <span class="text-gold">Help</span></h2>
+          <p class="text-md mb-4">Navigating the complex landscape of insurance products can be overwhelming. As IRDAI certified experts, we simplify this process through our methodical approach:</p>
+          <div class="accordion" data-animate="stagger-children">
+            <div class="accordion-item">
+              <h4>Needs Analysis & Assessment</h4>
+              <p>We evaluate your financial standing, family structure, and specific risks to determine the exact coverage you require.</p>
+            </div>
+            <div class="accordion-item">
+              <h4>Comparing Plans from Top Insurers</h4>
+              <p>We leverage our industry expertise to compare features and premiums across leading insurers to find the optimal match for you.</p>
+            </div>
+            <div class="accordion-item">
+              <h4>Guiding Through Documentation</h4>
+              <p>We handle the complex paperwork and application process to ensure a smooth, error-free policy issuance.</p>
+            </div>
+            <div class="accordion-item">
+              <h4>Claim Support & Assistance</h4>
+              <p>In your time of need, we stand by your side to expedite the claims process and advocate for your rights.</p>
+            </div>
+            <div class="accordion-item">
+              <h4>Annual Policy Review</h4>
+              <p>We periodically review your coverage to ensure it evolves alongside your changing life stages and financial goals.</p>
+            </div>
+          </div>
+        </div>
+        <div data-animate="slide-left" class="image-wrapper">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=800" alt="Insurance consultation process" class="rounded-xl shadow-lg w-100">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Benefits -->
+  <section class="section section-gradient">
+    <div class="container">
+      <div class="text-center mb-5" data-animate="slide-up">
+        <h2 class="heading-lg text-white">Key Benefits of Having <span class="text-gold">Insurance</span></h2>
+      </div>
+      <div class="grid-3" data-animate="stagger-children">
+        <div class="feature-card glass-card text-white">
+          <h4 class="heading-sm mb-2 text-gold">Financial Protection</h4>
+          <p class="text-sm">Shield yourself and your loved ones against uncertainty and severe economic setbacks during emergencies.</p>
+        </div>
+        <div class="feature-card glass-card text-white">
+          <h4 class="heading-sm mb-2 text-gold">Tax Benefits</h4>
+          <p class="text-sm">Maximize your savings with exemptions available under Section 80C and 80D of the Income Tax Act.</p>
+        </div>
+        <div class="feature-card glass-card text-white">
+          <h4 class="heading-sm mb-2 text-gold">Wealth Creation</h4>
+          <p class="text-sm">Leverage ULIP plans and endowment policies to grow your wealth while maintaining essential life cover.</p>
+        </div>
+        <div class="feature-card glass-card text-white">
+          <h4 class="heading-sm mb-2 text-gold">Medical Coverage</h4>
+          <p class="text-sm">Counteract the rising costs of healthcare with comprehensive medical policies and cashless treatment options.</p>
+        </div>
+        <div class="feature-card glass-card text-white">
+          <h4 class="heading-sm mb-2 text-gold">Business Continuity</h4>
+          <p class="text-sm">Ensure your business survives unforeseen disruptions and liabilities with targeted commercial insurance.</p>
+        </div>
+        <div class="feature-card glass-card text-white">
+          <h4 class="heading-sm mb-2 text-gold">Absolute Peace of Mind</h4>
+          <p class="text-sm">Live freely and confidently knowing that the future of your family and assets is securely protected.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Disclaimer Section -->
+  <section class="section bg-light">
+    <div class="container text-center" data-animate="fade-in">
+      <div class="max-w-3xl mx-auto p-4 border rounded shadow-sm bg-white">
+        <h3 class="heading-sm mb-3">Regulatory Disclaimer</h3>
+        <p class="text-sm text-gray-700 mb-2">Insurance is a subject matter of solicitation. IRDAI is not involved in activities like selling insurance directly or indirectly.</p>
+        <p class="text-sm text-gray-700 mb-2">Insurance products are governed by the respective insurer's terms and conditions. Elevate Wealth Services is an IRDAI certified distributor assisting clients in choosing suitable insurance products.</p>
+        <p class="text-sm text-gray-700">For more details on risk factors, terms, and conditions, please read the sales brochure carefully before concluding a sale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section text-center">
+    <div class="container" data-animate="scale-in">
+      <h2 class="heading-lg mb-4">Protect Your Family's Future <span class="text-gold">Today</span></h2>
+      <p class="text-md max-w-2xl mx-auto mb-5">Don't leave your financial security to chance. Connect with our experts to design an insurance portfolio that perfectly aligns with your needs.</p>
+      <a href="contact.html" class="btn btn-primary btn-magnetic">Schedule a Consultation</a>
+    </div>
+  </section>
+
+  <!-- Premium Footer -->
+  <footer class="premium-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="logo-icon">E</span>
+            <span class="logo-text">Elevate<span class="logo-highlight">Wealth</span></span>
+          </a>
+          <p class="footer-description">Your trusted partner for comprehensive financial solutions. We help you build, protect, and grow your wealth through expert guidance and personalised strategies.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/919815519057" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+            <a href="tel:+919815519057" aria-label="Phone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></a>
+            <a href="mailto:info@elevatewealthservices.com" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="sip-calculator.html">SIP Calculator</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="mutual-funds.html">Mutual Funds</a></li>
+            <li><a href="loans.html">Loan Assistance</a></li>
+            <li><a href="insurance.html">Insurance Solutions</a></li>
+            <li><a href="stocks.html">Stock Investment</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg> +91 98155 19057</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg> info@elevatewealthservices.com</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Chandigarh, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-compliance">
+        <p><strong>AMFI Registered</strong> Mutual Fund Distributor</p>
+        <p>Mutual Fund investments are subject to market risks. Read all scheme-related documents carefully before investing.</p>
+        <p>Insurance is a subject matter of solicitation. IRDAI is not involved in activities like selling insurance directly or indirectly.</p>
+        <p>Trading services are facilitated through our official trading partner, Aditya Birla Elevate. Elevate Wealth Services operates as an Authorized Sub Broker.</p>
+        <p>Loan assistance is subject to lender eligibility criteria and approval processes.</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Elevate Wealth Services. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/919815519057" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Cookie Banner -->
+  <div class="cookie-banner" id="cookieBanner">
+    <p>We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary btn-sm" id="acceptCookies">Accept</button>
+      <button class="btn btn-outline btn-sm" id="declineCookies">Decline</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Elevate Wealth Services — Trusted Financial Advisory | Mutual Funds, Insurance, Loans & Stock Investment</title>
+  <meta name="description" content="Elevate Wealth Services is your trusted financial partner in India, offering expert guidance in Mutual Funds, Insurance, Loans, and Stock Investments. Build, protect, and grow your wealth today.">
+  <meta name="keywords" content="Financial Advisory India, Mutual Funds, AMFI Registered, Insurance Solutions, IRDAI Certified, Loan Assistance, Stock Market Investment, Aditya Birla Elevate">
+  <meta name="author" content="Elevate Wealth Services">
+  <link rel="canonical" href="https://elevatewealthservices.com/index.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Elevate Wealth Services — Trusted Financial Advisory">
+  <meta property="og:description" content="Expert financial guidance for Mutual Funds, Insurance, Loans, and Stock Investments across India.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://elevatewealthservices.com/">
+  <meta property="og:image" content="https://elevatewealthservices.com/images/og-image.jpg">
+  <meta property="og:site_name" content="Elevate Wealth Services">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Elevate Wealth Services — Trusted Financial Advisory">
+  <meta name="twitter:description" content="Expert financial guidance for Mutual Funds, Insurance, Loans, and Stock Investments across India.">
+  <meta name="twitter:image" content="https://elevatewealthservices.com/images/og-image.jpg">
+
+  <!-- JSON-LD Organization Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FinancialService",
+    "name": "Elevate Wealth Services",
+    "url": "https://elevatewealthservices.com",
+    "logo": "https://elevatewealthservices.com/images/logo.png",
+    "description": "Premium financial advisory firm offering mutual funds, insurance, loans, and stock investment solutions.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Chandigarh",
+      "addressCountry": "IN"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91-98155-19057",
+      "contactType": "customer service",
+      "email": "info@elevatewealthservices.com"
+    },
+    "sameAs": [
+      "https://wa.me/919815519057"
+    ]
+  }
+  </script>
+
+  <!-- Fonts + CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loader">
+      <span class="logo-icon loader-icon">E</span>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+  
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">E</span>
+        <span class="logo-text">Elevate<span class="logo-highlight">Wealth</span></span>
+      </a>
+      <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle">Services <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+          <ul class="dropdown-menu">
+            <li><a href="mutual-funds.html">Mutual Funds</a></li>
+            <li><a href="loans.html">Loan Assistance</a></li>
+            <li><a href="insurance.html">Insurance Solutions</a></li>
+            <li><a href="stocks.html">Stock Investment</a></li>
+          </ul>
+        </li>
+        <li><a href="sip-calculator.html">SIP Calculator</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Book Free Consultation</a></li>
+      </ul>
+    </div>
+  </nav>
+  
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <canvas id="heroCanvas" class="hero-canvas"></canvas>
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-blob hero-blob-3"></div>
+    
+    <div class="container">
+      <div class="hero-content fade-in" data-animate>
+        <div class="hero-badge">Trusted Financial Services Platform</div>
+        <h1 class="heading-xl">Helping You <span class="text-gradient">Build</span>, <span class="text-gradient">Protect</span> &amp; <span class="text-gradient">Grow</span> Your Wealth</h1>
+        <p class="text-lg subtitle">Delivering comprehensive financial solutions across India with bespoke strategies designed for your long-term prosperity and absolute peace of mind.</p>
+        
+        <div class="hero-actions stagger-children">
+          <a href="contact.html" class="btn btn-primary btn-magnetic">Start Your Journey</a>
+          <a href="#services" class="btn btn-secondary">Explore Services</a>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="hero-stat-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span>AMFI Registered</span>
+          </div>
+          <div class="hero-stat-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>IRDAI Certified</span>
+          </div>
+          <div class="hero-stat-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            <span>500+ Families Served</span>
+          </div>
+          <div class="hero-stat-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            <span>Pan India Reach</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="scroll-indicator">
+      <div class="mouse-icon"></div>
+    </div>
+  </section>
+
+  <!-- Services Overview -->
+  <section id="services" class="section section-gradient" data-animate>
+    <div class="container">
+      <div class="section-header text-center slide-up">
+        <h2 class="heading-lg">Our Premium <span class="text-gold">Services</span></h2>
+        <p class="text-md">Comprehensive financial strategies tailored to meet your unique life goals.</p>
+      </div>
+      
+      <div class="grid-4 service-grid stagger-children">
+        <!-- Service Card 1 -->
+        <div class="service-card glass-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+          </div>
+          <h3 class="heading-sm">Mutual Fund Distribution</h3>
+          <p class="text-sm">Optimise your returns with expertly selected, diversified mutual fund portfolios designed for maximum capital appreciation.</p>
+          <a href="mutual-funds.html" class="service-link">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        
+        <!-- Service Card 2 -->
+        <div class="service-card glass-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 class="heading-sm">Loan Assistance</h3>
+          <p class="text-sm">Seamless access to housing, personal, and business financing with competitive rates through our expansive lender network.</p>
+          <a href="loans.html" class="service-link">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        
+        <!-- Service Card 3 -->
+        <div class="service-card glass-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="heading-sm">Insurance Solutions</h3>
+          <p class="text-sm">Safeguard your family's future and health with carefully structured life and medical insurance policies.</p>
+          <a href="insurance.html" class="service-link">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+        
+        <!-- Service Card 4 -->
+        <div class="service-card glass-card">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          </div>
+          <h3 class="heading-sm">Stock Market Investment</h3>
+          <p class="text-sm">Participate directly in India's growth story through our authorized sub-broker services with Aditya Birla Elevate.</p>
+          <a href="stocks.html" class="service-link">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section" data-animate>
+    <div class="container">
+      <div class="section-header text-center slide-up">
+        <h2 class="heading-lg">Why Choose <span class="text-gradient">Elevate Wealth</span></h2>
+        <p class="text-md">We provide an unparalleled advisory experience combining technological ease with profound human expertise.</p>
+      </div>
+      
+      <div class="grid-3 stagger-children">
+        <div class="feature-card premium-card">
+          <h4 class="heading-sm">Expert Financial Guidance</h4>
+          <p class="text-sm">Decades of cumulative market experience applied to secure and augment your financial portfolio.</p>
+        </div>
+        <div class="feature-card premium-card">
+          <h4 class="heading-sm">Personalised Investment Plans</h4>
+          <p class="text-sm">No two families are alike. We design bespoke strategies matched precisely to your risk appetite and objectives.</p>
+        </div>
+        <div class="feature-card premium-card">
+          <h4 class="heading-sm">Pan India Service</h4>
+          <p class="text-sm">Geography is no barrier. Our digital infrastructure allows us to manage clients effectively across the entire country.</p>
+        </div>
+        <div class="feature-card premium-card">
+          <h4 class="heading-sm">Online & Offline Support</h4>
+          <p class="text-sm">Whether you prefer face-to-face meetings or virtual consultations, our team is highly accessible and responsive.</p>
+        </div>
+        <div class="feature-card premium-card">
+          <h4 class="heading-sm">Trusted Partner Network</h4>
+          <p class="text-sm">We associate exclusively with India's most respected Asset Management Companies, Insurers, and Lenders.</p>
+        </div>
+        <div class="feature-card premium-card">
+          <h4 class="heading-sm">Transparent & Compliant</h4>
+          <p class="text-sm">Operated with 100% adherence to AMFI and IRDAI regulations, ensuring completely transparent advisory services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Investment Journey -->
+  <section class="section section-dark" data-animate>
+    <div class="container">
+      <div class="section-header text-center slide-up">
+        <h2 class="heading-lg">Your Journey to <span class="text-gold">Financial Freedom</span></h2>
+        <p class="text-md">A structured, five-step process to transform your financial aspirations into reality.</p>
+      </div>
+      
+      <div class="timeline">
+        <div class="timeline-item slide-left">
+          <div class="timeline-content">
+            <span class="badge">Step 01</span>
+            <h4 class="heading-sm">Initial Consultation</h4>
+            <p class="text-sm">We sit down to understand your life goals, current financial standing, and timeline.</p>
+          </div>
+        </div>
+        <div class="timeline-item slide-right">
+          <div class="timeline-content">
+            <span class="badge">Step 02</span>
+            <h4 class="heading-sm">Financial Health Assessment</h4>
+            <p class="text-sm">A deep-dive analysis of your assets, liabilities, income streams, and risk tolerance.</p>
+          </div>
+        </div>
+        <div class="timeline-item slide-left">
+          <div class="timeline-content">
+            <span class="badge">Step 03</span>
+            <h4 class="heading-sm">Custom Strategy Design</h4>
+            <p class="text-sm">Formulating a targeted asset allocation plan combining mutual funds, equities, and insurance buffers.</p>
+          </div>
+        </div>
+        <div class="timeline-item slide-right">
+          <div class="timeline-content">
+            <span class="badge">Step 04</span>
+            <h4 class="heading-sm">Implementation & Execution</h4>
+            <p class="text-sm">Seamless execution of your portfolio via our robust digital platform and trusted partnerships.</p>
+          </div>
+        </div>
+        <div class="timeline-item slide-left">
+          <div class="timeline-content">
+            <span class="badge">Step 05</span>
+            <h4 class="heading-sm">Ongoing Review & Optimisation</h4>
+            <p class="text-sm">Continuous monitoring, periodic rebalancing, and tactical adjustments in response to market cycles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section" data-animate>
+    <div class="container">
+      <div class="grid-4 stagger-children text-center">
+        <div class="stat-item">
+          <h2 class="stat-number heading-xl text-gradient"><span data-counter="500">0</span>+</h2>
+          <p class="stat-label text-md">Families Served</p>
+        </div>
+        <div class="stat-item">
+          <h2 class="stat-number heading-xl text-gradient">₹<span data-counter="10">0</span>Cr+</h2>
+          <p class="stat-label text-md">Assets Guided</p>
+        </div>
+        <div class="stat-item">
+          <h2 class="stat-number heading-xl text-gradient"><span data-counter="4">0</span>+</h2>
+          <p class="stat-label text-md">Years Experience</p>
+        </div>
+        <div class="stat-item">
+          <h2 class="stat-number heading-xl text-gradient"><span data-counter="15">0</span>+</h2>
+          <p class="stat-label text-md">Financial Products</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted Partners -->
+  <section class="partners-section section" data-animate>
+    <div class="container">
+      <div class="section-header text-center slide-up">
+        <h2 class="heading-lg">Our Trusted <span class="text-gold">Partners</span></h2>
+        <p class="text-md">We collaborate with India's leading financial institutions to bring you the best opportunities.</p>
+      </div>
+      
+      <div class="logo-carousel">
+        <div class="carousel-track">
+          <div class="partner-logo">
+            <img src="public/partners/hdfc-mutual-fund.png" alt="HDFC Mutual Fund" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="text-md" style="display:none; font-weight: 600;">HDFC Mutual Fund</span>
+          </div>
+          <div class="partner-logo">
+            <img src="public/partners/kotak-mutual-fund.png" alt="Kotak Mutual Fund" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="text-md" style="display:none; font-weight: 600;">Kotak Mutual Fund</span>
+          </div>
+          <div class="partner-logo">
+            <img src="public/partners/nippon-india.png" alt="Nippon India Mutual Fund" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="text-md" style="display:none; font-weight: 600;">Nippon India</span>
+          </div>
+          <div class="partner-logo">
+            <img src="public/partners/motilal-oswal.png" alt="Motilal Oswal Mutual Fund" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="text-md" style="display:none; font-weight: 600;">Motilal Oswal</span>
+          </div>
+          <div class="partner-logo">
+            <img src="public/partners/aditya-birla-elevate.png" alt="Aditya Birla Elevate" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="text-md" style="display:none; font-weight: 600;">Aditya Birla Elevate</span>
+          </div>
+          
+          <!-- Duplicate for infinite scroll -->
+          <div class="partner-logo">
+            <img src="public/partners/hdfc-mutual-fund.png" alt="HDFC Mutual Fund" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="text-md" style="display:none; font-weight: 600;">HDFC Mutual Fund</span>
+          </div>
+          <div class="partner-logo">
+            <img src="public/partners/kotak-mutual-fund.png" alt="Kotak Mutual Fund" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="text-md" style="display:none; font-weight: 600;">Kotak Mutual Fund</span>
+          </div>
+          <div class="partner-logo">
+            <img src="public/partners/nippon-india.png" alt="Nippon India Mutual Fund" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="text-md" style="display:none; font-weight: 600;">Nippon India</span>
+          </div>
+          <div class="partner-logo">
+            <img src="public/partners/motilal-oswal.png" alt="Motilal Oswal Mutual Fund" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="text-md" style="display:none; font-weight: 600;">Motilal Oswal</span>
+          </div>
+          <div class="partner-logo">
+            <img src="public/partners/aditya-birla-elevate.png" alt="Aditya Birla Elevate" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="text-md" style="display:none; font-weight: 600;">Aditya Birla Elevate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIP Calculator Preview -->
+  <section class="section section-gradient" data-animate>
+    <div class="container">
+      <div class="grid-2 align-center">
+        <div class="slide-left">
+          <h2 class="heading-lg">Plan Your Wealth with our <span class="text-gold">SIP Calculator</span></h2>
+          <p class="text-md" style="margin-bottom: 2rem;">Discover the power of compounding. Estimate your future wealth corpus based on your monthly investment, expected return rate, and tenure.</p>
+          <ul style="list-style: none; margin-bottom: 2rem;">
+            <li style="margin-bottom: 0.5rem;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" style="vertical-align: middle; margin-right: 0.5rem;"><polyline points="20 6 9 17 4 12"/></svg> Accurate Projections</li>
+            <li style="margin-bottom: 0.5rem;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" style="vertical-align: middle; margin-right: 0.5rem;"><polyline points="20 6 9 17 4 12"/></svg> Easy Goal Setting</li>
+            <li style="margin-bottom: 0.5rem;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" style="vertical-align: middle; margin-right: 0.5rem;"><polyline points="20 6 9 17 4 12"/></svg> 100% Free to Use</li>
+          </ul>
+          <a href="sip-calculator.html" class="btn btn-primary">Calculate Returns Now</a>
+        </div>
+        <div class="slide-right">
+          <div class="glass-card" style="padding: 3rem; text-align: center;">
+            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-gold" style="margin-bottom: 1.5rem;"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+            <h3 class="heading-md">Interactive Wealth Simulator</h3>
+            <p class="text-sm">Take control of your financial destiny today. Run simulations and see how small disciplined investments can create massive wealth over time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Preview -->
+  <section class="section" data-animate>
+    <div class="container">
+      <div class="section-header text-center slide-up">
+        <h2 class="heading-lg">Frequently Asked <span class="text-gradient">Questions</span></h2>
+        <p class="text-md">Find quick answers to our most common queries.</p>
+      </div>
+      
+      <div class="accordion slide-up" style="max-width: 800px; margin: 0 auto;">
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span class="heading-sm">What services does Elevate Wealth Services offer?</span>
+            <svg class="accordion-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-content">
+            <p class="text-sm">We provide comprehensive financial advisory encompassing Mutual Fund Distribution, Insurance Solutions (Life & Health), Loan Assistance, and direct Stock Market Investments through our authorized partnership with Aditya Birla Elevate.</p>
+          </div>
+        </div>
+        
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span class="heading-sm">How do I start investing in mutual funds?</span>
+            <svg class="accordion-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-content">
+            <p class="text-sm">Starting is simple. Book a free consultation with our experts. We will assess your risk profile, define your financial goals, complete your KYC (if required), and guide you in selecting the right mutual fund schemes to initiate your SIP or lumpsum investment.</p>
+          </div>
+        </div>
+        
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span class="heading-sm">Is my investment safe?</span>
+            <svg class="accordion-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-content">
+            <p class="text-sm">While all market-linked investments carry inherent risks, we mitigate these risks through profound market research, strategic asset allocation, and strict adherence to regulatory guidelines. We are fully AMFI registered, ensuring your investments are handled professionally and transparently.</p>
+          </div>
+        </div>
+        
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span class="heading-sm">Do you provide online services?</span>
+            <svg class="accordion-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-content">
+            <p class="text-sm">Absolutely. We offer complete Pan-India online support. You can onboard, track your portfolio, and consult with our financial advisors digitally from the comfort of your home.</p>
+          </div>
+        </div>
+        
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span class="heading-sm">How can I book a consultation?</span>
+            <svg class="accordion-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-content">
+            <p class="text-sm">You can book a consultation by filling out the form on our Contact page, clicking the 'Book Free Consultation' button in the navigation bar, calling us directly, or messaging us on WhatsApp via the floating icon on our website.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center" style="margin-top: 2rem;">
+        <a href="faq.html" class="btn btn-outline">View All FAQs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section section-dark text-center" data-animate>
+    <div class="container slide-up">
+      <h2 class="heading-xl">Ready to Start Your <span class="text-gold">Wealth Journey?</span></h2>
+      <p class="text-lg subtitle" style="max-width: 700px; margin: 0 auto 3rem;">Connect with our experts today for a comprehensive evaluation of your financial landscape and take the first step towards absolute financial independence.</p>
+      
+      <div style="display: flex; gap: 1rem; justify-content: center; margin-bottom: 4rem; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-gold btn-magnetic">Book Free Consultation</a>
+        <a href="tel:+919815519057" class="btn btn-outline">Call Now</a>
+      </div>
+      
+      <div class="glass-card" style="max-width: 600px; margin: 0 auto; padding: 2rem;">
+        <h4 class="heading-sm" style="margin-bottom: 1rem;">Subscribe to Market Insights</h4>
+        <form class="form-group" style="display: flex; gap: 0.5rem; margin-bottom: 0;">
+          <input type="email" class="form-input" placeholder="Enter your email address" required style="flex: 1;">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium Footer -->
+  <footer class="premium-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="logo-icon">E</span>
+            <span class="logo-text">Elevate<span class="logo-highlight">Wealth</span></span>
+          </a>
+          <p class="footer-description">Your trusted partner for comprehensive financial solutions. We help you build, protect, and grow your wealth through expert guidance and personalised strategies.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/919815519057" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+            <a href="tel:+919815519057" aria-label="Phone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></a>
+            <a href="mailto:info@elevatewealthservices.com" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="sip-calculator.html">SIP Calculator</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="mutual-funds.html">Mutual Funds</a></li>
+            <li><a href="loans.html">Loan Assistance</a></li>
+            <li><a href="insurance.html">Insurance Solutions</a></li>
+            <li><a href="stocks.html">Stock Investment</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get In Touch</h4>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg> +91 98155 19057</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg> info@elevatewealthservices.com</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Chandigarh, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-compliance">
+        <p><strong>AMFI Registered</strong> Mutual Fund Distributor</p>
+        <p>Mutual Fund investments are subject to market risks. Read all scheme-related documents carefully before investing.</p>
+        <p>Insurance is a subject matter of solicitation. IRDAI is not involved in activities like selling insurance directly or indirectly.</p>
+        <p>Trading services are facilitated through our official trading partner, Aditya Birla Elevate. Elevate Wealth Services operates as an Authorized Sub Broker.</p>
+        <p>Loan assistance is subject to lender eligibility criteria and approval processes.</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Elevate Wealth Services. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Elements -->
+  <a href="https://wa.me/919815519057" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+  
+  <div class="cookie-banner" id="cookieBanner">
+    <p>We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary btn-sm" id="acceptCookies">Accept</button>
+      <button class="btn btn-outline btn-sm" id="declineCookies">Decline</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/three-bg.js"></script>
+</body>
+</html>
